@@ -31,13 +31,13 @@ The exact list of supported formats is determined by the backend ([ONLYOFFICE in
 
 To be able to edit documents in Alfresco Content App, you will need an instance of [ONLYOFFICE Docs](https://www.onlyoffice.com/docs) (Document Server). You can install free Community version or scalable Enterprise Edition.
 
-To install **free Community version**, use [Docker](https://github.com/onlyoffice/Docker-DocumentServer) (recommended) or follow [these instructions](https://helpcenter.onlyoffice.com/docs/installation/docs-community-install-ubuntu.aspx) for Debian, Ubuntu, or derivatives.
+To install **free Community version**, use [Docker](https://github.com/onlyoffice/Docker-DocumentServer) (recommended) or follow [these instructions](https://helpcenter.onlyoffice.com/docs/installation/community/linux/installing/install-ubuntu) for Debian, Ubuntu, or derivatives.
 
 To install **Enterprise Edition**, follow instructions [here](https://helpcenter.onlyoffice.com/docs/installation/enterprise).
 
 Community Edition vs Enterprise Edition comparison can be found [here](#onlyoffice-docs-editions).
 
-Alternatively, you can opt for **ONLYOFFICE Docs Cloud** which doesn't require downloading and installation. To get ONLYOFFICE Docs Cloud, get started [here](https://www.onlyoffice.com/docs-registration).
+Alternatively, you can opt for **ONLYOFFICE Docs Connect** which doesn't require downloading and installation. [Get started here](https://www.onlyoffice.com/signup)
 
 ## Installing ONLYOFFICE extension for Alfresco Content App
 
@@ -152,8 +152,8 @@ Once installed, the extension adds the following actions to the Alfresco Content
 
 - **Edit in ONLYOFFICE:** Right-click a supported file (or use the toolbar) and select **Edit in ONLYOFFICE** to open the document in the full ONLYOFFICE editor.
 - **View in ONLYOFFICE:** For view-only formats, select **View in ONLYOFFICE** to open a read-only preview.
-- **Create in ONLYOFFICE:** Use the **Create** toolbar menu and choose **Create in ONLYOFFICE** to create a new blank document, spreadsheet, or presentation.
-- **Convert in ONLYOFFICE:** Select **Convert in ONLYOFFICE** to convert a file to its OOXML equivalent.
+- **Create with ONLYOFFICE:** Use the **Create** toolbar menu and choose **Create with ONLYOFFICE** to create a new blank document, spreadsheet, or presentation.
+- **Convert using ONLYOFFICE:** Select **Convert using ONLYOFFICE** to convert a file to its OOXML equivalent.
 - **Download As:** Select **Download As** to export a file in an alternate format.
 
 > **Note:** Actions are only shown for formats supported by the installed backend version of ONLYOFFICE integration for Alfresco.
@@ -172,7 +172,7 @@ The table below will help you to make the right choice.
 | Pricing and licensing | Community Edition | Enterprise Edition |
 | ------------- | ------------- | ------------- |
 | | [Get it now](https://www.onlyoffice.com/download-community?utm_source=github&utm_medium=cpc&utm_campaign=GitHubAlfrescoExtension#docs-community)  | [Start Free Trial](https://www.onlyoffice.com/download?utm_source=github&utm_medium=cpc&utm_campaign=GitHubAlfrescoExtension#docs-enterprise)  |
-| Cost  | FREE  | [Go to the pricing page](https://www.onlyoffice.com/docs-enterprise-prices?utm_source=github&utm_medium=cpc&utm_campaign=GitHubAlfrescoExtension)  |
+| Cost  | FREE  | [Go to the pricing page](https://www.onlyoffice.com/pricing?utm_source=github&utm_medium=cpc&utm_campaign=GitHubAlfrescoExtension)  |
 | Number of users | up to 20 recommended | As in chosen pricing plan |
 | License | GNU AGPL v.3 | Proprietary |
 | **Support** | **Community Edition** | **Enterprise Edition** |
